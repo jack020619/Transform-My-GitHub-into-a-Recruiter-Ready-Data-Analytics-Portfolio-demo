@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Power BI churn dashboard mockup">
+  <defs>
+    <linearGradient id="d-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1120"/><stop offset="1" stop-color="#131c31"/>
+    </linearGradient>
+    <linearGradient id="d-kpi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="d-bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.3"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="d-bar2" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#c084fc" stop-opacity="0.3"/><stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#d-bg)"/>
+
+  <!-- header -->
+  <text x="40" y="52" font-family="'Segoe UI',Arial,sans-serif" font-size="26" font-weight="800" fill="#f8fafc">Customer Churn — Executive Dashboard</text>
+  <text x="40" y="80" font-family="'Segoe UI',Arial,sans-serif" font-size="15" fill="#94a3b8">Power BI · refreshed daily · 7,043 customers</text>
+  <rect x="1090" y="34" width="150" height="34" rx="17" fill="#1e293b" stroke="#334155"/>
+  <text x="1165" y="56" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="14" fill="#7dd3fc" font-weight="600">FY24 · Q4</text>
+
+  <!-- KPI cards -->
+  <g font-family="'Segoe UI',Arial,sans-serif">
+    <g>
+      <rect x="40" y="108" width="288" height="120" rx="14" fill="url(#d-kpi)" stroke="#334155"/>
+      <text x="64" y="150" font-size="15" fill="#94a3b8">Overall Churn Rate</text>
+      <text x="64" y="196" font-size="42" font-weight="800" fill="#f87171">26.5%</text>
+      <text x="230" y="196" font-size="16" fill="#34d399" font-weight="700">▼ 18%</text>
+    </g>
+    <g>
+      <rect x="344" y="108" width="288" height="120" rx="14" fill="url(#d-kpi)" stroke="#334155"/>
+      <text x="368" y="150" font-size="15" fill="#94a3b8">Revenue at Risk</text>
+      <text x="368" y="196" font-size="42" font-weight="800" fill="#fbbf24">$1.45M</text>
+      <text x="560" y="196" font-size="16" fill="#f87171" font-weight="700">▲ 4%</text>
+    </g>
+    <g>
+      <rect x="648" y="108" width="288" height="120" rx="14" fill="url(#d-kpi)" stroke="#334155"/>
+      <text x="672" y="150" font-size="15" fill="#94a3b8">Model AUC</text>
+      <text x="672" y="196" font-size="42" font-weight="800" fill="#38bdf8">0.86</text>
+      <text x="864" y="196" font-size="16" fill="#34d399" font-weight="700">good</text>
+    </g>
+    <g>
+      <rect x="952" y="108" width="288" height="120" rx="14" fill="url(#d-kpi)" stroke="#334155"/>
+      <text x="976" y="150" font-size="15" fill="#94a3b8">Retained (proj.)</text>
+      <text x="976" y="196" font-size="42" font-weight="800" fill="#34d399">1,240</text>
+      <text x="1168" y="196" font-size="16" fill="#94a3b8">accts</text>
+    </g>
+  </g>
+
+  <!-- Bar chart: churn by contract -->
+  <g font-family="'Segoe UI',Arial,sans-serif">
+    <rect x="40" y="252" width="596" height="288" rx="14" fill="url(#d-kpi)" stroke="#334155"/>
+    <text x="64" y="288" font-size="16" font-weight="700" fill="#e2e8f0">Churn Rate by Contract Type</text>
+    <g transform="translate(80,320)">
+      <rect x="0"   y="30"  width="120" height="150" rx="6" fill="url(#d-bar)"/>
+      <rect x="180" y="120" width="120" height="60"  rx="6" fill="url(#d-bar)"/>
+      <rect x="360" y="150" width="120" height="30"  rx="6" fill="url(#d-bar)"/>
+      <text x="60"  y="205" text-anchor="middle" font-size="13" fill="#94a3b8">Month-to-month</text>
+      <text x="240" y="205" text-anchor="middle" font-size="13" fill="#94a3b8">One year</text>
+      <text x="420" y="205" text-anchor="middle" font-size="13" fill="#94a3b8">Two year</text>
+      <text x="60"  y="20"  text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">42.7%</text>
+      <text x="240" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">11.3%</text>
+      <text x="420" y="140" text-anchor="middle" font-size="15" font-weight="700" fill="#f8fafc">2.8%</text>
+    </g>
+  </g>
+
+  <!-- Donut: churn split -->
+  <g font-family="'Segoe UI',Arial,sans-serif">
+    <rect x="652" y="252" width="288" height="288" rx="14" fill="url(#d-kpi)" stroke="#334155"/>
+    <text x="676" y="288" font-size="16" font-weight="700" fill="#e2e8f0">Churn Split</text>
+    <g transform="translate(796,410)">
+      <circle r="80" fill="none" stroke="#334155" stroke-width="26"/>
+      <circle r="80" fill="none" stroke="#f87171" stroke-width="26"
+        stroke-dasharray="133 502" stroke-dashoffset="0" transform="rotate(-90)"/>
+      <text x="0" y="-4" text-anchor="middle" font-size="30" font-weight="800" fill="#f8fafc">26.5%</text>
+      <text x="0" y="20" text-anchor="middle" font-size="13" fill="#94a3b8">churned</text>
+    </g>
+  </g>
+
+  <!-- Feature importance -->
+  <g font-family="'Segoe UI',Arial,sans-serif">
+    <rect x="956" y="252" width="284" height="288" rx="14" fill="url(#d-kpi)" stroke="#334155"/>
+    <text x="980" y="288" font-size="16" font-weight="700" fill="#e2e8f0">Top Churn Drivers</text>
+    <g transform="translate(980,312)" font-size="12" fill="#cbd5e1">
+      <text x="0" y="22">Contract</text>       <rect x="90" y="10" width="150" height="14" rx="7" fill="url(#d-bar2)"/>
+      <text x="0" y="58">Tenure</text>         <rect x="90" y="46" width="126" height="14" rx="7" fill="url(#d-bar2)"/>
+      <text x="0" y="94">Monthly charges</text><rect x="130" y="82" width="100" height="14" rx="7" fill="url(#d-bar2)"/>
+      <text x="0" y="130">Tech support</text>   <rect x="106" y="118" width="82"  height="14" rx="7" fill="url(#d-bar2)"/>
+      <text x="0" y="166">Fiber optic</text>    <rect x="96" y="154" width="70"  height="14" rx="7" fill="url(#d-bar2)"/>
+      <text x="0" y="202">Paperless bill</text> <rect x="112" y="190" width="48"  height="14" rx="7" fill="url(#d-bar2)"/>
+    </g>
+  </g>
+
+  <!-- Trend line -->
+  <g font-family="'Segoe UI',Arial,sans-serif">
+    <rect x="40" y="556" width="1200" height="140" rx="14" fill="url(#d-kpi)" stroke="#334155"/>
+    <text x="64" y="588" font-size="16" font-weight="700" fill="#e2e8f0">Monthly Churn Trend — actual vs. after intervention</text>
+    <!-- legend -->
+    <g font-family="'Segoe UI',Arial,sans-serif" font-size="12">
+      <line x1="620" y1="583" x2="648" y2="583" stroke="#f87171" stroke-width="3"/>
+      <text x="654" y="588" fill="#94a3b8">Actual</text>
+      <line x1="720" y1="583" x2="748" y2="583" stroke="#34d399" stroke-width="3" stroke-dasharray="6 5"/>
+      <text x="754" y="588" fill="#94a3b8">After intervention</text>
+    </g>
+    <polyline points="80,624 200,620 320,626 440,618 560,624 680,616 800,622 920,614 1040,620 1160,614"
+      fill="none" stroke="#f87171" stroke-width="3"/>
+    <polyline points="80,624 200,630 320,638 440,646 560,652 680,660 800,666 920,672 1040,678 1160,682"
+      fill="none" stroke="#34d399" stroke-width="3" stroke-dasharray="6 5"/>
+  </g>
+</svg>

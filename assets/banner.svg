@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Telco Customer Churn Analysis banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+
+  <!-- subtle grid -->
+  <g stroke="#334155" stroke-opacity="0.35" stroke-width="1">
+    <line x1="0" y1="80" x2="1280" y2="80"/>
+    <line x1="0" y1="160" x2="1280" y2="160"/>
+    <line x1="0" y1="240" x2="1280" y2="240"/>
+  </g>
+
+  <!-- decorative chart on the right -->
+  <g transform="translate(840,70)">
+    <g fill="url(#bar)">
+      <rect x="0"   y="120" width="34" height="60"  rx="4"/>
+      <rect x="52"  y="90"  width="34" height="90"  rx="4"/>
+      <rect x="104" y="60"  width="34" height="120" rx="4"/>
+      <rect x="156" y="100" width="34" height="80"  rx="4"/>
+      <rect x="208" y="40"  width="34" height="140" rx="4"/>
+      <rect x="260" y="70"  width="34" height="110" rx="4"/>
+      <rect x="312" y="20"  width="34" height="160" rx="4"/>
+    </g>
+    <polyline points="17,150 69,120 121,95 173,110 225,60 277,80 329,45"
+      fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#soft)"/>
+    <polyline points="17,150 69,120 121,95 173,110 225,60 277,80 329,45"
+      fill="none" stroke="#e0f2fe" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#e0f2fe">
+      <circle cx="17" cy="150" r="5"/><circle cx="121" cy="95" r="5"/>
+      <circle cx="225" cy="60" r="5"/><circle cx="329" cy="45" r="5"/>
+    </g>
+  </g>
+
+  <!-- text -->
+  <g transform="translate(72,96)" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+    <rect x="0" y="-44" width="10" height="140" rx="5" fill="url(#accent)"/>
+    <text x="34" y="0" font-size="20" letter-spacing="4" fill="#7dd3fc" font-weight="600">DATA ANALYTICS CASE STUDY</text>
+    <text x="32" y="52" font-size="52" font-weight="800" fill="#f8fafc">Telco Customer Churn</text>
+    <text x="34" y="98" font-size="26" fill="#cbd5e1">Reducing churn by 18% with Python, SQL &amp; Power BI</text>
+  </g>
+
+  <!-- tech chips -->
+  <g transform="translate(74,232)" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600">
+    <g fill="#0b1120">
+      <rect x="0"   y="0" width="96"  height="34" rx="17" fill="#38bdf8"/>
+      <rect x="108" y="0" width="70"  height="34" rx="17" fill="#818cf8"/>
+      <rect x="190" y="0" width="118" height="34" rx="17" fill="#c084fc"/>
+      <rect x="320" y="0" width="132" height="34" rx="17" fill="#34d399"/>
+    </g>
+    <g fill="#0b1120" text-anchor="middle">
+      <text x="48"  y="22">Python</text>
+      <text x="143" y="22">SQL</text>
+      <text x="249" y="22">Power BI</text>
+      <text x="386" y="22">Scikit-learn</text>
+    </g>
+  </g>
+</svg>

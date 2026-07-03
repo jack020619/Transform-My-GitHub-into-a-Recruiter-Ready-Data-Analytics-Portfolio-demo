@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data & artifacts (keep raw/processed out of git; ship samples only)
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+models/
+reports/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
